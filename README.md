@@ -22,4 +22,6 @@ This is a simple Java-based Gallery Image Manager.
 
 2. Run:
    java Main
+
+   
 URL:https://github.com/Prajwal-CC106/Gallery_manager/edit/main/README.md
